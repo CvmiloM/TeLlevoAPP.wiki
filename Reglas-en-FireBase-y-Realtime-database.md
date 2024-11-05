@@ -17,7 +17,7 @@ service firebase.storage {
 
 ### **Realtime Database**
 
-```json
+json
 {
   "rules": {
     ".read": true,
