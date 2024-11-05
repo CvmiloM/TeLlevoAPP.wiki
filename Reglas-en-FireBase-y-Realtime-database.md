@@ -4,7 +4,7 @@
 
 ### **Storage**
 
-```json
+json
 service firebase.storage {
   match /b/{bucket}/o {
     match /profile_images/{userId} {
