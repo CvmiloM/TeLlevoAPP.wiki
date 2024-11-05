@@ -13,6 +13,7 @@ service firebase.storage {
   }
 }
 
+
 **Nota: Estas reglas permiten que los usuarios autenticados puedan leer y escribir solo en sus propias imágenes de perfil. Aunque funciona para desarrollo, no es la configuración más segura para producción, ya que otros recursos pueden quedar expuestos si no se configuran correctamente.**
 
 ### **Realtime Database**
@@ -24,6 +25,9 @@ json
     ".write": true
   }
 }
+
+
+
 **Nota: Estas reglas permiten a cualquier usuario leer y escribir en toda la base de datos. Esto es muy inseguro para producción porque expone todos los datos a manipulaciones y accesos no autorizados. Asegúrate de ajustar estas reglas antes de lanzar la aplicación.**
 
 # Estructura de la Base de Datos
