@@ -60,8 +60,7 @@ El archivo `AndroidManifest.xml` es fundamental en cualquier aplicación de Andr
 ***
 
 # Configuraciones Adicionales
-###  La actividad principal (MainActivity) se configura para manejar diversos cambios de configuración y garantizar que la aplicación se mantenga en una 
-     sola 
+###  La actividad principal (MainActivity) se configura para manejar diversos cambios de configuración y garantizar que la aplicación se mantenga en una sola 
 ###  instancia (singleTask).
 ###  El proveedor de archivos (FileProvider) se configura para facilitar el intercambio de archivos entre la aplicación y otros servicios.
 
@@ -74,16 +73,16 @@ El archivo `AndroidManifest.xml` es fundamental en cualquier aplicación de Andr
 
 import type { CapacitorConfig } from '@capacitor/cli';
 
-> const config: CapacitorConfig = {
->   appId: 'io.ionic.starter',
->   appName: 'AutoAPP',
->   webDir: 'www',
->   bundledWebRuntime: false,
->   plugins: {
->     Geolocation: {
->       enabled: true
->     }
->   }
-> };
+const config: CapacitorConfig = {
+  appId: 'io.ionic.starter',
+  appName: 'AutoAPP',
+  webDir: 'www',
+  bundledWebRuntime: false,
+  plugins: {
+    Geolocation: {
+      enabled: true
+    }
+  }
+};
 
-> export default config;
+export default config;
