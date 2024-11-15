@@ -49,11 +49,15 @@ El archivo `AndroidManifest.xml` es fundamental en cualquier aplicación de Andr
 
 </manifest>
 
+***
+
 # Explicación de los Permisos
 
 ###  INTERNET: Permite que la aplicación acceda a Internet, esencial para funciones que requieren conectividad en línea.
 ###  ACCESS_FINE_LOCATION y ACCESS_COARSE_LOCATION: Son permisos necesarios para acceder a la ubicación precisa y aproximada del dispositivo, usados en 
 ###  funciones como el seguimiento en tiempo real.
+
+***
 
 # Configuraciones Adicionales
 ###  La actividad principal (MainActivity) se configura para manejar diversos cambios de configuración y garantizar que la aplicación se mantenga en una 
@@ -61,22 +65,25 @@ El archivo `AndroidManifest.xml` es fundamental en cualquier aplicación de Andr
 ###  instancia (singleTask).
 ###  El proveedor de archivos (FileProvider) se configura para facilitar el intercambio de archivos entre la aplicación y otros servicios.
 
+
+***
+
 # 2. capacitor.config.ts
 
 ### Este archivo define la configuración específica de Capacitor, incluyendo el identificador de la aplicación (appId), el nombre (appName), y la configuración de plugins, como el de Geolocalización.
 
 import type { CapacitorConfig } from '@capacitor/cli';
 
-´´const config: CapacitorConfig = {
-  appId: 'io.ionic.starter',
-  appName: 'AutoAPP',
-  webDir: 'www',
-  bundledWebRuntime: false,
-  plugins: {
-    Geolocation: {
-      enabled: true
-    }
-  }
-};
+> const config: CapacitorConfig = {
+>   appId: 'io.ionic.starter',
+>   appName: 'AutoAPP',
+>   webDir: 'www',
+>   bundledWebRuntime: false,
+>   plugins: {
+>     Geolocation: {
+>       enabled: true
+>     }
+>   }
+> };
 
-export default config;
+> export default config;
