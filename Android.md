@@ -1,4 +1,4 @@
-## Este apartado describe la configuración necesaria para el funcionamiento de la aplicación en dispositivos Android. A continuación, se detalla el archivo AndroidManifest.xml para permisos y configuraciones, así como el archivo capacitor.config.ts para la configuración de plugins específicos.
+###  Este apartado describe la configuración necesaria para el funcionamiento de la aplicación en dispositivos Android. A continuación, se detalla el archivo AndroidManifest.xml para permisos y configuraciones, así como el archivo capacitor.config.ts para la configuración de plugins específicos.
 
 ## 1. `AndroidManifest.xml`
 
@@ -51,29 +51,32 @@ El archivo `AndroidManifest.xml` es fundamental en cualquier aplicación de Andr
 
 # Explicación de los Permisos
 
-## INTERNET: Permite que la aplicación acceda a Internet, esencial para funciones que requieren conectividad en línea.
-## ACCESS_FINE_LOCATION y ACCESS_COARSE_LOCATION: Son permisos necesarios para acceder a la ubicación precisa y aproximada del dispositivo, usados en funciones como el seguimiento en tiempo real.
+###  INTERNET: Permite que la aplicación acceda a Internet, esencial para funciones que requieren conectividad en línea.
+###  ACCESS_FINE_LOCATION y ACCESS_COARSE_LOCATION: Son permisos necesarios para acceder a la ubicación precisa y aproximada del dispositivo, usados en 
+###  funciones como el seguimiento en tiempo real.
 
 # Configuraciones Adicionales
-## La actividad principal (MainActivity) se configura para manejar diversos cambios de configuración y garantizar que la aplicación se mantenga en una sola instancia (singleTask).
-## El proveedor de archivos (FileProvider) se configura para facilitar el intercambio de archivos entre la aplicación y otros servicios.
+###  La actividad principal (MainActivity) se configura para manejar diversos cambios de configuración y garantizar que la aplicación se mantenga en una 
+     sola 
+###  instancia (singleTask).
+###  El proveedor de archivos (FileProvider) se configura para facilitar el intercambio de archivos entre la aplicación y otros servicios.
+
 # 2. capacitor.config.ts
 
-## Este archivo define la configuración específica de Capacitor, incluyendo el identificador de la aplicación (appId), el nombre (appName), y la configuración de plugins, como el de Geolocalización.
+### Este archivo define la configuración específica de Capacitor, incluyendo el identificador de la aplicación (appId), el nombre (appName), y la configuración de plugins, como el de Geolocalización.
 
+import type { CapacitorConfig } from '@capacitor/cli';
 
-`import type { CapacitorConfig } from '@capacitor/cli';`
+´´const config: CapacitorConfig = {
+  appId: 'io.ionic.starter',
+  appName: 'AutoAPP',
+  webDir: 'www',
+  bundledWebRuntime: false,
+  plugins: {
+    Geolocation: {
+      enabled: true
+    }
+  }
+};
 
-`const config: CapacitorConfig = {`
-  `appId: 'io.ionic.starter',`
-  `appName: 'AutoAPP',`
-  `webDir: 'www',`
-  `bundledWebRuntime: false,`
-  `plugins: {`
-    `Geolocation: {`
-      `enabled: true`
-    `}`
-  `}`
-`};`
-
-`export default config;`
+export default config;
